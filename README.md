@@ -1,6 +1,6 @@
 # k-dsp-envelope
 
-K1574 · 振幅包络 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1574 · 振幅包络 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K ADSR 振幅包络发生器，按起音(Attack)/衰减(Decay)/延音(Sustain)时间窗分段线性求值并钳位于 [0,1000]。
 
@@ -11,7 +11,7 @@ K1574 · 振幅包络 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import dsp_envelope;`：
 
 ```sh
-k add kense-labs/k-dsp-envelope --version "^0.1.0"
+k add kense-labs/k-dsp-envelope --version "^0.1.1"
 k lock
 k audit
 ```
