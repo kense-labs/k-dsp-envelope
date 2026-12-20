@@ -1,4 +1,4 @@
-namespace core;
+namespace dsp_envelope_core;
 
 import std;
 
