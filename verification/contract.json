@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K ADSR 振幅包络发生器，按起音(Attack)/衰减(Decay)/延音(Sustain)时间窗分段线性求值并钳位于 [0,1000]。",
+  "domain": "采样时刻(-1..300)、起音/衰减时长与延音电平共 24 组包络验证。",
+  "mutant": [
+    "    if req.sustain_milli < 0 || req.sustain_milli > 1000 {",
+    "    if req.sustain_milli < 0 || req.sustain_milli > 1500 {"
+  ]
+}
