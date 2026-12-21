@@ -17,14 +17,14 @@ struct EnvelopeOut {
     stage:       i64  = 0,
 }
 
-fn envelope_diagnostic(rc: i64) -> const u8[:] {
+inline fn envelope_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_envelope_timing"; }
     if rc == 2 { return "sustain_out_of_range"; }
     return "unknown_error";
 }
 
-fn next_level(req: EnvelopeSpec&) -> EnvelopeOut {
+inline fn next_level(req: EnvelopeSpec&) -> EnvelopeOut {
     if req.t_ms < 0 || req.attack_ms <= 0 || req.decay_ms <= 0 {
         return EnvelopeOut { ok: false, rc: 1, .. };
     }
